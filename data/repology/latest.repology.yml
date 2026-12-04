@@ -1,3 +1,14 @@
+- repo: nix_stable_24_05
+  srcname: gowall
+  visiblename: gowall
+  version: 0.1.8
+  origversion: null
+  status: outdated
+  summary: Tool to convert a Wallpaper's color scheme / palette
+  maintainers:
+    - emily+nix@downunderctf.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: gowall
   binname: gowall
@@ -48,17 +59,6 @@
   origversion: null
   status: rolling
   summary: Tool to convert a Wallpaper's color scheme / palette
-- repo: nix_stable_24_05
-  srcname: gowall
-  visiblename: gowall
-  version: 0.1.8
-  origversion: null
-  status: outdated
-  summary: Tool to convert a Wallpaper's color scheme / palette
-  maintainers:
-    - emily+nix@downunderctf.com
-  licenses:
-    - MIT
 - repo: nix_stable_24_11
   srcname: gowall
   visiblename: gowall
@@ -98,6 +98,19 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: gowall
+  visiblename: gowall
+  version: 0.2.4
+  origversion: null
+  status: newest
+  summary: Tool to convert a Wallpaper's color scheme / palette
+  maintainers:
+    - max@alstercaminer.com
+    - emily+nix@downunderctf.com
+    - frandres00@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: gowall
   visiblename: gowall
   version: 0.2.4
