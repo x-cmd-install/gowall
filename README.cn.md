@@ -39,18 +39,18 @@ x install gowall
 
 ## 累计统计
 
-- **发布数**: 12 · **已合并 PR**: 39 · **开放 PR**: 8 · **已关闭 issue**: 35 · **开放 issue**: 9 · **提交数**: 216
+- **发布数**: 12 · **已合并 PR**: 39 · **开放 PR**: 9 · **已关闭 issue**: 35 · **开放 issue**: 9 · **提交数**: 216
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 5 | 1 | 0 | 0 | 5 |
-| last60d | 2026-10-06 | 0 | 12 | 3 | 0 | 1 | 20 |
-| 90d | 2026-09-06 | 0 | 12 | 3 | 0 | 2 | 20 |
-| last180d | 2026-06-08 | 0 | 12 | 3 | 1 | 2 | 21 |
-| 360d | 2025-12-10 | 1 | 18 | 4 | 5 | 3 | 49 |
-| last720d | 2024-12-15 | 5 | 33 | 8 | 29 | 9 | 152 |
+| 30d | 2026-11-06 | 0 | 5 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-07 | 0 | 11 | 4 | 0 | 1 | 16 |
+| 90d | 2026-09-07 | 0 | 12 | 4 | 0 | 2 | 20 |
+| last180d | 2026-06-09 | 0 | 12 | 4 | 1 | 2 | 20 |
+| 360d | 2025-12-11 | 1 | 18 | 5 | 5 | 3 | 47 |
+| last720d | 2024-12-16 | 5 | 33 | 9 | 29 | 9 | 152 |
 
 ## Release 资产
 
@@ -62,6 +62,16 @@ x install gowall
 | [gowall-arm64-darwin.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-arm64-darwin.tar.gz) | 12.7 MiB | `native/darwin/arm64` |
 | [gowall-arm64-windows.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-arm64-windows.tar.gz) | 12.7 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/gowall) 上共有 **13** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.2.4` | ✅ latest |
+| Nix unstable | `0.2.4` | ✅ latest |
+| Void | `0.2.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 gowall 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gowall` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -71,4 +81,4 @@ gowall 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T09:19:28Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T09:05:57Z._

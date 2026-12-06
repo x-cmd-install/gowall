@@ -39,18 +39,18 @@ Total: **13,998** lines of code across **135** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 39 · **Open PRs**: 8 · **Closed issues**: 35 · **Open issues**: 9 · **Commits**: 216
+- **Releases**: 12 · **Merged PRs**: 39 · **Open PRs**: 9 · **Closed issues**: 35 · **Open issues**: 9 · **Commits**: 216
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 5 | 1 | 0 | 0 | 5 |
-| last60d | 2026-10-06 | 0 | 12 | 3 | 0 | 1 | 20 |
-| 90d | 2026-09-06 | 0 | 12 | 3 | 0 | 2 | 20 |
-| last180d | 2026-06-08 | 0 | 12 | 3 | 1 | 2 | 21 |
-| 360d | 2025-12-10 | 1 | 18 | 4 | 5 | 3 | 49 |
-| last720d | 2024-12-15 | 5 | 33 | 8 | 29 | 9 | 152 |
+| 30d | 2026-11-06 | 0 | 5 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-07 | 0 | 11 | 4 | 0 | 1 | 16 |
+| 90d | 2026-09-07 | 0 | 12 | 4 | 0 | 2 | 20 |
+| last180d | 2026-06-09 | 0 | 12 | 4 | 1 | 2 | 20 |
+| 360d | 2025-12-11 | 1 | 18 | 5 | 5 | 3 | 47 |
+| last720d | 2024-12-16 | 5 | 33 | 9 | 29 | 9 | 152 |
 
 ## Release assets
 
@@ -62,6 +62,16 @@ Total: **13,998** lines of code across **135** files in the top 5 languages.
 | [gowall-arm64-darwin.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-arm64-darwin.tar.gz) | 12.7 MiB | `native/darwin/arm64` |
 | [gowall-arm64-windows.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-arm64-windows.tar.gz) | 12.7 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **13** distros on [repology.org](https://repology.org/project/gowall). **7** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.2.4` | ✅ latest |
+| Nix unstable | `0.2.4` | ✅ latest |
+| Void | `0.2.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for gowall lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gowall` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -71,4 +81,4 @@ Install metadata for gowall lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:19:27Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:05:57Z._
