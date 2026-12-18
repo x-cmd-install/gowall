@@ -45,12 +45,12 @@ Total: **14,348** lines of code across **136** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 2 | 1 | 0 | 1 | 4 |
-| last60d | 2026-10-18 | 0 | 8 | 3 | 0 | 2 | 8 |
-| 90d | 2026-09-18 | 0 | 14 | 3 | 0 | 3 | 23 |
-| last180d | 2026-06-20 | 0 | 14 | 3 | 0 | 3 | 23 |
-| 360d | 2025-12-22 | 1 | 19 | 4 | 5 | 4 | 50 |
-| last720d | 2024-12-27 | 5 | 34 | 8 | 29 | 10 | 154 |
+| 30d | 2026-11-18 | 0 | 2 | 1 | 0 | 1 | 4 |
+| last60d | 2026-10-19 | 0 | 8 | 3 | 0 | 2 | 8 |
+| 90d | 2026-09-19 | 0 | 14 | 3 | 0 | 3 | 23 |
+| last180d | 2026-06-21 | 0 | 14 | 3 | 0 | 3 | 23 |
+| 360d | 2025-12-23 | 1 | 19 | 4 | 5 | 4 | 50 |
+| last720d | 2024-12-28 | 5 | 34 | 8 | 29 | 10 | 154 |
 
 ## Release assets
 
@@ -62,6 +62,16 @@ Total: **14,348** lines of code across **136** files in the top 5 languages.
 | [gowall-arm64-darwin.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-arm64-darwin.tar.gz) | 12.7 MiB | `native/darwin/arm64` |
 | [gowall-arm64-windows.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-arm64-windows.tar.gz) | 12.7 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **13** distros on [repology.org](https://repology.org/project/gowall). **7** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `0.2.4` | ✅ latest |
+| Void | `0.2.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for gowall lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gowall` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -71,4 +81,4 @@ Install metadata for gowall lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T20:32:19Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:22:16Z._
