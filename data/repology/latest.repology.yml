@@ -1,14 +1,10 @@
-- repo: nix_stable_24_05
+- repo: homebrew
   srcname: gowall
   visiblename: gowall
-  version: 0.1.8
+  version: HEAD
   origversion: null
-  status: outdated
+  status: rolling
   summary: Tool to convert a Wallpaper's color scheme / palette
-  maintainers:
-    - emily+nix@downunderctf.com
-  licenses:
-    - MIT
 - repo: aur
   srcname: gowall
   binname: gowall
@@ -38,7 +34,7 @@
   binname: gowall
   visiblename: graphics/gowall
   version: 0.2.4
-  origversion: 0.2.4_13
+  origversion: 0.2.4_14
   status: newest
   summary: Versatile tool to process images
   maintainers:
@@ -52,13 +48,17 @@
   origversion: null
   status: newest
   summary: Tool to convert a Wallpaper's color scheme / palette
-- repo: homebrew
+- repo: nix_stable_24_05
   srcname: gowall
   visiblename: gowall
-  version: HEAD
+  version: 0.1.8
   origversion: null
-  status: rolling
+  status: outdated
   summary: Tool to convert a Wallpaper's color scheme / palette
+  maintainers:
+    - emily+nix@downunderctf.com
+  licenses:
+    - MIT
 - repo: nix_stable_24_11
   srcname: gowall
   visiblename: gowall
