@@ -29,48 +29,38 @@ Total: **14,348** lines of code across **136** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.2.4` (2026-04-09)
-- **Last commit**: 2026-12-17
+- **Latest**: `v0.2.5` (2026-12-18)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 2,332 · **Forks**: 39 · **Open issues**: 45 · **Contributors**: 9
+- **Stars**: 2,331 · **Forks**: 39 · **Open issues**: 45 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 41 · **Open PRs**: 8 · **Closed issues**: 35 · **Open issues**: 10 · **Commits**: 219
+- **Releases**: 13 · **Merged PRs**: 41 · **Open PRs**: 8 · **Closed issues**: 35 · **Open issues**: 10 · **Commits**: 220
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 2 | 1 | 0 | 1 | 4 |
-| last60d | 2026-10-19 | 0 | 8 | 3 | 0 | 2 | 8 |
-| 90d | 2026-09-19 | 0 | 14 | 3 | 0 | 3 | 23 |
-| last180d | 2026-06-21 | 0 | 14 | 3 | 0 | 3 | 23 |
-| 360d | 2025-12-23 | 1 | 19 | 4 | 5 | 4 | 50 |
-| last720d | 2024-12-28 | 5 | 34 | 8 | 29 | 10 | 154 |
+| 30d | 2026-11-19 | 1 | 2 | 1 | 0 | 1 | 5 |
+| last60d | 2026-10-20 | 1 | 7 | 3 | 0 | 2 | 9 |
+| 90d | 2026-09-20 | 1 | 14 | 3 | 0 | 3 | 24 |
+| last180d | 2026-06-22 | 1 | 14 | 3 | 0 | 3 | 24 |
+| 360d | 2025-12-24 | 2 | 19 | 4 | 5 | 4 | 51 |
+| last720d | 2024-12-29 | 6 | 34 | 8 | 29 | 10 | 155 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [gowall-amd64-darwin.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-amd64-darwin.tar.gz) | 13.6 MiB | `native/darwin/x64` |
-| [gowall-amd64-linux.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-amd64-linux.tar.gz) | 13.6 MiB | `native/linux/x64` |
-| [gowall-amd64-windows.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-amd64-windows.tar.gz) | 13.7 MiB | `native/win/x64` |
-| [gowall-arm64-darwin.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-arm64-darwin.tar.gz) | 12.7 MiB | `native/darwin/arm64` |
-| [gowall-arm64-windows.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.4/gowall-arm64-windows.tar.gz) | 12.7 MiB | `native/win/arm64` |
-
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/gowall). **7** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.2.4` | ✅ latest |
-| Void | `0.2.1` | ⚠️ outdated |
+| [gowall-amd64-darwin.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.5/gowall-amd64-darwin.tar.gz) | 14.3 MiB | `native/darwin/x64` |
+| [gowall-amd64-linux.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.5/gowall-amd64-linux.tar.gz) | 14.4 MiB | `native/linux/x64` |
+| [gowall-amd64-windows.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.5/gowall-amd64-windows.tar.gz) | 14.5 MiB | `native/win/x64` |
+| [gowall-arm64-darwin.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.5/gowall-arm64-darwin.tar.gz) | 14.2 MiB | `native/darwin/arm64` |
+| [gowall-arm64-windows.tar.gz](https://github.com/Achno/gowall/releases/download/v0.2.5/gowall-arm64-windows.tar.gz) | 14.1 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -81,4 +71,4 @@ Install metadata for gowall lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:22:16Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:21:12Z._
