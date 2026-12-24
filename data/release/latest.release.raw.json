@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 15016904,
       "digest": "sha256:95df1734abbc3846924157d66c68640c31fe7732454468b9b9e08f4620214921",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-18T14:31:52Z",
       "updated_at": "2026-12-18T14:31:53Z",
       "browser_download_url": "https://github.com/Achno/gowall/releases/download/v0.2.5/gowall-amd64-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 15078304,
       "digest": "sha256:a1f204548c1f70d2a032b30b540dc80af3745eb9b194941408ba139e8bd204d9",
-      "download_count": 937,
+      "download_count": 1098,
       "created_at": "2026-12-18T14:31:47Z",
       "updated_at": "2026-12-18T14:31:49Z",
       "browser_download_url": "https://github.com/Achno/gowall/releases/download/v0.2.5/gowall-amd64-linux.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 15179225,
       "digest": "sha256:7e3ccb686848cf013754c0d6dece0370a9ce0a056754940ba704b710cba612f9",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-18T14:31:54Z",
       "updated_at": "2026-12-18T14:31:55Z",
       "browser_download_url": "https://github.com/Achno/gowall/releases/download/v0.2.5/gowall-amd64-windows.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 14856231,
       "digest": "sha256:0f06dceda5ddeb971aa1b11b08d78cce39c0edb0fe3f36505b0b880a487a2a4f",
-      "download_count": 20,
+      "download_count": 23,
       "created_at": "2026-12-18T14:31:49Z",
       "updated_at": "2026-12-18T14:31:51Z",
       "browser_download_url": "https://github.com/Achno/gowall/releases/download/v0.2.5/gowall-arm64-darwin.tar.gz"
