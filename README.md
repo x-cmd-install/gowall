@@ -14,11 +14,11 @@ x install gowall
 
 ## Code insight
 
-Total: **14,355** lines of code across **136** files in the top 5 languages.
+Total: **14,833** lines of code across **144** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 14,355 | 799 | 2,767 | 135 |
+| Go | 14,833 | 820 | 2,799 | 143 |
 | Markdown | 0 | 144 | 66 | 1 |
 
 ## Source
@@ -30,27 +30,27 @@ Total: **14,355** lines of code across **136** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.5` (2026-12-18)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-29
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 2,354 · **Forks**: 40 · **Open issues**: 45 · **Contributors**: 9
+- **Stars**: 2,355 · **Forks**: 40 · **Open issues**: 45 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 42 · **Open PRs**: 8 · **Closed issues**: 35 · **Open issues**: 10 · **Commits**: 221
+- **Releases**: 13 · **Merged PRs**: 43 · **Open PRs**: 8 · **Closed issues**: 36 · **Open issues**: 9 · **Commits**: 222
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 3 | 0 | 0 | 1 | 5 |
-| last60d | 2026-10-30 | 1 | 8 | 3 | 0 | 2 | 10 |
-| 90d | 2026-09-30 | 1 | 15 | 3 | 0 | 3 | 25 |
-| last180d | 2026-07-02 | 1 | 15 | 3 | 0 | 3 | 25 |
-| 360d | 2026-01-03 | 2 | 20 | 4 | 4 | 4 | 52 |
-| last720d | 2025-01-08 | 6 | 35 | 8 | 28 | 10 | 154 |
+| 30d | 2026-11-30 | 1 | 4 | 0 | 0 | 1 | 6 |
+| last60d | 2026-10-31 | 1 | 9 | 3 | 0 | 2 | 11 |
+| 90d | 2026-10-01 | 1 | 16 | 3 | 1 | 2 | 26 |
+| last180d | 2026-07-03 | 1 | 16 | 3 | 1 | 2 | 26 |
+| 360d | 2026-01-04 | 2 | 21 | 4 | 5 | 3 | 53 |
+| last720d | 2025-01-09 | 6 | 36 | 8 | 29 | 9 | 155 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for gowall lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:02:08Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:27:43Z._
