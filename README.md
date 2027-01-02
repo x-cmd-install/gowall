@@ -35,7 +35,7 @@ Total: **14,833** lines of code across **144** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,354 · **Forks**: 40 · **Open issues**: 45 · **Contributors**: 9
+- **Stars**: 2,356 · **Forks**: 40 · **Open issues**: 45 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **14,833** lines of code across **144** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 4 | 0 | 0 | 1 | 6 |
-| last60d | 2026-11-02 | 1 | 9 | 2 | 0 | 2 | 11 |
-| 90d | 2026-10-03 | 1 | 16 | 3 | 0 | 2 | 26 |
-| last180d | 2026-07-05 | 1 | 16 | 3 | 1 | 2 | 26 |
-| 360d | 2026-01-06 | 2 | 21 | 4 | 5 | 3 | 53 |
-| last720d | 2025-01-11 | 6 | 36 | 8 | 29 | 9 | 155 |
+| 30d | 2026-12-03 | 1 | 4 | 0 | 0 | 1 | 6 |
+| last60d | 2026-11-03 | 1 | 9 | 2 | 0 | 2 | 11 |
+| 90d | 2026-10-04 | 1 | 16 | 3 | 0 | 2 | 26 |
+| last180d | 2026-07-06 | 1 | 16 | 3 | 1 | 2 | 26 |
+| 360d | 2026-01-07 | 2 | 21 | 4 | 5 | 3 | 53 |
+| last720d | 2025-01-12 | 6 | 36 | 8 | 29 | 9 | 155 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for gowall lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:04:27Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:20:54Z._
